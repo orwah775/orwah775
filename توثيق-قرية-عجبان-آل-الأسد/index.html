@@ -1,0 +1,634 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>عروة الأسد | توثيق قرية عجبان آل الأسد</title>
+
+<meta name="description" content="الموقع التوثيقي لقرية عجبان آل الأسد في مقنع الأعلى، مديرية النادرة، محافظة إب، اليمن. أرشيف الصور والكتب والمخطوطات والوثائق والخرائط والمصادر.">
+
+<meta name="keywords" content="عروة الأسد، عجبان آل الأسد، عجبان النادرة، قرية عجبان، مقنع الأعلى، النادرة، إب، اليمن، مشجر آل مقشر الأسد">
+
+<meta name="author" content="عروة الأسد">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#263c32">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f6f5f0;
+  color: #303a33;
+  line-height: 1.9;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* رأس الموقع */
+
+header {
+  background: #263c32;
+  color: white;
+  padding: 16px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #d3b77d;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: #eee9df;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #d3b77d;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  background:
+  linear-gradient(90deg, rgba(20,40,30,.88), rgba(20,40,30,.48)),
+  url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1600&q=85")
+  center/cover;
+  color: white;
+}
+
+.hero-content {
+  padding: 70px 0;
+  max-width: 750px;
+}
+
+.hero small {
+  color: #dfc58f;
+  font-size: 15px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 58px);
+  margin: 15px 0;
+}
+
+.hero h2 {
+  font-size: 23px;
+  color: #e3d3b2;
+  font-weight: normal;
+  margin-bottom: 14px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #f0eee8;
+  margin-bottom: 25px;
+}
+
+.main-button {
+  display: inline-block;
+  background: #c3a66c;
+  color: #263c32;
+  padding: 11px 26px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.main-button:hover {
+  background: white;
+}
+
+/* الأقسام العامة */
+
+section {
+  padding: 60px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 28px;
+  color: #294b3b;
+}
+
+.section-title p {
+  color: #777;
+  font-size: 14px;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 3px;
+  background: #b99a60;
+  margin: 12px auto;
+}
+
+/* التعريف */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.about img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about h2 {
+  color: #294b3b;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.about p {
+  color: #606b63;
+  margin-bottom: 12px;
+}
+
+/* الموقع الجغرافي */
+
+.location-section {
+  background: #e9ede7;
+}
+
+.location-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 750px;
+  margin: auto;
+  border-right: 5px solid #b99a60;
+}
+
+.location-box p {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.location-box strong {
+  color: #294b3b;
+}
+
+.map-link {
+  display: inline-block;
+  margin-top: 18px;
+  background: #294b3b;
+  color: white;
+  padding: 9px 20px;
+  border-radius: 6px;
+}
+
+/* بطاقات الأقسام */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px #0000000c;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 20px #00000016;
+}
+
+.card-image {
+  height: 175px;
+  background: #e8ece6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 52px;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card h3 {
+  color: #294b3b;
+  font-size: 20px;
+}
+
+.card p {
+  color: #777;
+  font-size: 14px;
+  margin: 8px 0 15px;
+}
+
+.card a {
+  color: #987b45;
+  font-weight: bold;
+}
+
+/* منهجية التوثيق */
+
+.method-section {
+  background: #e9ede7;
+}
+
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.method-item {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.method-item .icon {
+  font-size: 35px;
+}
+
+.method-item h3 {
+  color: #294b3b;
+  margin: 8px 0;
+}
+
+.method-item p {
+  color: #777;
+  font-size: 14px;
+}
+
+/* التذييل */
+
+footer {
+  background: #263c32;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer h2 {
+  color: #dfc58f;
+  font-size: 26px;
+}
+
+footer p {
+  color: #e2e4dd;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+footer .copyright {
+  margin-top: 20px;
+  color: #c5c9c0;
+  font-size: 12px;
+}
+
+/* الهاتف */
+
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about img {
+    height: 230px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .card-image {
+    height: 125px;
+  }
+
+  .card-content {
+    padding: 13px;
+  }
+
+  .card h3 {
+    font-size: 17px;
+  }
+
+  .method-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- رأس الموقع -->
+
+<header>
+<div class="container header-content">
+
+<div class="logo">عروة <span>الأسد</span></div>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#about">عن القرية</a>
+<a href="#location">الموقع</a>
+<a href="#archive">الأرشيف</a>
+<a href="#sources">التوثيق</a>
+</nav>
+
+</div>
+</header>
+
+<!-- الواجهة الرئيسية -->
+
+<div class="hero" id="home">
+<div class="container hero-content">
+
+<small>مشروع التوثيق التاريخي والتراثي</small>
+
+<h1>عجبان آل الأسد</h1>
+
+<h2>ذاكرة المكان... وشواهد التاريخ</h2>
+
+<p>
+منصة توثيقية للتعريف بقرية عجبان آل الأسد،
+وحفظ تاريخها المحلي وتراثها الجغرافي،
+وجمع الصور والكتب والمخطوطات والوثائق والمصادر المتعلقة بها.
+</p>
+
+<a href="#archive" class="main-button">
+اكتشف الأرشيف
+</a>
+
+</div>
+</div>
+
+<!-- عن القرية -->
+
+<section id="about">
+<div class="container">
+
+<div class="about">
+
+<img
+src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80"
+alt="مشهد طبيعي">
+
+<div>
+
+<h2>عن قرية عجبان آل الأسد</h2>
+
+<p>
+تقع قرية عجبان آل الأسد في عزلة مقنع الأعلى،
+مديرية النادرة، محافظة إب، الجمهورية اليمنية.
+</p>
+
+<p>
+يهدف هذا المشروع إلى توثيق القرية والتعريف بموقعها
+ومعالمها وتاريخها المحلي، وحفظ ما يتصل بها من
+مصادر ووثائق وشواهد وصور ومواد تراثية.
+</p>
+
+<p>
+ويعمل الأرشيف على تنظيم المواد التوثيقية
+وإتاحتها للباحثين والمهتمين بتاريخ المنطقة.
+</p>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- الموقع الجغرافي -->
+
+<section class="location-section" id="location">
+<div class="container">
+
+<div class="section-title">
+<h2>الموقع الجغرافي</h2>
+<p>الموقع الإداري لقرية عجبان آل الأسد</p>
+</div>
+
+<div class="location-box">
+
+<p><strong>الدولة:</strong> الجمهورية اليمنية</p>
+<p><strong>المحافظة:</strong> إب</p>
+<p><strong>المديرية:</strong> النادرة</p>
+<p><strong>العزلة:</strong> مقنع الأعلى</p>
+<p><strong>القرية:</strong> عجبان آل الأسد</p>
+
+<a class="map-link"
+href="https://www.google.com/maps/search/?api=1&query=عجبان+النادرة+اليمن"
+target="_blank" rel="noopener">
+عرض الموقع على خرائط Google
+</a>
+
+</div>
+</div>
+</section>
+
+<!-- الأرشيف -->
+
+<section id="archive">
+<div class="container">
+
+<div class="section-title">
+<h2>أقسام الأرشيف والتوثيق</h2>
+<p>المواد والوثائق المتعلقة بالقرية</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="card-image">📷</div>
+<div class="card-content">
+<h3>الصور</h3>
+<p>صور القرية ومعالمها الطبيعية والعمرانية.</p>
+<a href="https://github.com/orwah775/orwah775/tree/main/الصور" target="_blank" rel="noopener">استعرض الصور ←</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-image">📚</div>
+<div class="card-content">
+<h3>الكتب</h3>
+<p>الكتب والمؤلفات والمراجع التاريخية.</p>
+<a href="https://github.com/orwah775/orwah775/tree/main/الكتاب" target="_blank" rel="noopener">استعرض الكتب ←</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-image">📜</div>
+<div class="card-content">
+<h3>المخطوطات</h3>
+<p>المخطوطات والمواد التراثية القديمة.</p>
+<a href="https://github.com/orwah775/orwah775/tree/main/المخطوطات" target="_blank" rel="noopener">استعرض المخطوطات ←</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-image">📄</div>
+<div class="card-content">
+<h3>الوثائق</h3>
+<p>المستندات والشواهد التاريخية.</p>
+<a href="https://github.com/orwah775/orwah775/tree/main/الوثائق" target="_blank" rel="noopener">استعرض الوثائق ←</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-image">🗺️</div>
+<div class="card-content">
+<h3>الخرائط</h3>
+<p>الخرائط الجغرافية والتاريخية للقرية ومحيطها.</p>
+<a href="https://github.com/orwah775/orwah775/tree/main/الخرائط" target="_blank" rel="noopener">استعرض الخرائط ←</a>
+</div>
+</div>
+
+<div class="card">
+<div class="card-image">📖</div>
+<div class="card-content">
+<h3>المصادر</h3>
+<p>المراجع والمصادر التي يستند إليها التوثيق.</p>
+<a href="https://github.com/orwah775/orwah775/tree/main/الملف%3A%20المصادر" target="_blank" rel="noopener">استعرض المصادر ←</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- منهجية التوثيق -->
+
+<section class="method-section" id="sources">
+<div class="container">
+
+<div class="section-title">
+<h2>منهجية التوثيق</h2>
+<p>العناية بالمصادر وتمييز أنواع المعلومات</p>
+</div>
+
+<div class="method-grid">
+
+<div class="method-item">
+<div class="icon">📚</div>
+<h3>المصادر المنشورة</h3>
+<p>
+الكتب والمراجع والمواقع المنشورة
+التي يمكن الرجوع إليها والتحقق منها.
+</p>
+</div>
+
+<div class="method-item">
+<div class="icon">📜</div>
+<h3>الوثائق والشواهد</h3>
+<p>
+المخطوطات والوثائق والصور
+والخرائط التاريخية.
+</p>
+</div>
+
+<div class="method-item">
+<div class="icon">🏡</div>
+<h3>الروايات المحلية</h3>
+<p>
+الروايات الشفوية والمعلومات المحلية
+مع تمييزها عن الحقائق المثبتة.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- التذييل -->
+
+<footer>
+
+<h2>عروة الأسد</h2>
+
+<p>مشروع التوثيق التاريخي والتراثي لقرية عجبان آل الأسد</p>
+
+<p>مقنع الأعلى · مديرية النادرة · محافظة إب · اليمن</p>
+
+<p class="copyright">
+جميع الحقوق محفوظة لمشروع التوثيق
+</p>
+
+</footer>
+
+</body>
+</html>
