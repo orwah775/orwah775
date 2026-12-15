@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://orwah775.github.io/orwah775/sitemap.xml
